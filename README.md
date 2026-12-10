@@ -9,5 +9,3 @@ Coursework and research code by **Rae Huan** (MEng Engineering Mathematics, Univ
 | [opinion-dynamics-segregation](opinion-dynamics-segregation) | Grid-based consensus and segregation model with flood-fill cluster detection, using only NumPy, Matplotlib and the standard library. Also a 1D cellular automaton. | Python, NumPy, Matplotlib |
 | [propeller-bifurcation-julia](propeller-bifurcation-julia) | Research assistant work: Julia framework for bifurcation and whirl-flutter analysis of propellers. | Julia |
 | [mdm1-modelling](mdm1-modelling) | Mathematical modelling project: traffic-light strategies for a single-lane bridge. | Python |
-
-Each folder has its own README. Scripts are standalone; install dependencies with `pip install numpy scipy matplotlib scikit-learn`. Julia code needs `Plots`, `LaTeXStrings` and `LinearAlgebra`.
