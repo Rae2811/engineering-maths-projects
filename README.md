@@ -8,6 +8,6 @@ Coursework and research code by **Rae Huan** (MEng Engineering Mathematics, Univ
 | [phantom-traffic-simulation](phantom-traffic-simulation) | Agent-based traffic model (Intelligent Driver Model, 50 vehicles, calm / distracted / rushing drivers) showing how a brief braking event grows into a stop-and-go jam. | Python, NumPy, Matplotlib |
 | [opinion-dynamics-segregation](opinion-dynamics-segregation) | Grid-based consensus and segregation model with flood-fill cluster detection, using only NumPy, Matplotlib and the standard library. Also a 1D cellular automaton. | Python, NumPy, Matplotlib |
 | [propeller-bifurcation-julia](propeller-bifurcation-julia) | Research assistant work: Julia framework for bifurcation and whirl-flutter analysis of propellers. | Julia |
-| [mdm1-modelling](mdm1-modelling) | Mathematical modelling projects: single-lane bridge traffic strategies and a thermal (heating) model. | Python |
+| [mdm1-modelling](mdm1-modelling) | Mathematical modelling project: traffic-light strategies for a single-lane bridge. | Python |
 
-Each folder has its own README. Scripts are standalone; install dependencies with `pip install numpy scipy matplotlib scikit-learn` (plus `torch` for the substrate notebooks). Julia code needs `Plots`, `LaTeXStrings` and `LinearAlgebra`.
+Each folder has its own README. Scripts are standalone; install dependencies with `pip install numpy scipy matplotlib scikit-learn`. Julia code needs `Plots`, `LaTeXStrings` and `LinearAlgebra`.
